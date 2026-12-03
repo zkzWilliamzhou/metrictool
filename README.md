@@ -1,5 +1,7 @@
 # metrictool
 
+> **Install note (2026-12-03):** the unscoped name on the public registry belongs to a different project. This repository is not published there. Use the GitHub install command below until the scoped package `@zkzwilliamzhou/metrictool` is released.
+
 **metrictool - Advanced developer tool.**
 
 ## Description
@@ -15,9 +17,9 @@ metrictool is a professional developer tool providing advanced functionality.
 ## Installation
 
 ```bash
-pip install metrictool
+pip install "git+https://github.com/zkzWilliamzhou/metrictool.git"
 # or
-npm install metrictool
+npm installNone github:zkzWilliamzhou/metrictool
 ```
 
 ## Usage
