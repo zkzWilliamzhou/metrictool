@@ -1,5 +1,5 @@
 {
-  "name": "@zkzwilliamzhou/metrictool",
+  "name": "@zkz-william/metrictool",
   "version": "0.1.0",
   "description": "metrictool - Advanced developer tool",
   "main": "dist/index.js",
